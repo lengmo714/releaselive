@@ -1,4 +1,8 @@
 https://releaseleaf.com/
+https://releaseleaf.com/pythonsubprocessbuildsteps.html
+https://releaseleaf.com/pythonclibooleanoverride.html
+https://releaseleaf.com/pythonenumexportformats.html
+https://releaseleaf.com/pythonxmlnamespaces.html
 https://releaseleaf.com/pythondecimalconfig.html
 https://releaseleaf.com/pythonsqlitebatchrollback.html
 https://releaseleaf.com/pythonutctimestampconfig.html
