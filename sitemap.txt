@@ -1,4 +1,5 @@
 https://releaseleaf.com/
+https://releaseleaf.com/pythonspooledreports.html
 https://releaseleaf.com/pythonaccumulateoffsets.html
 https://releaseleaf.com/pythonnlargestassets.html
 https://releaseleaf.com/pythonmedianbuildtimings.html
@@ -293,5 +294,11 @@ https://releaseleaf.com/stfgpcomo.html
 https://releaseleaf.com/maammosien.html
 https://releaseleaf.com/vhvemacofs.html
 https://releaseleaf.com/about/
+https://releaseleaf.com/topics/android/
+https://releaseleaf.com/topics/cocos-creator/
+https://releaseleaf.com/topics/
 https://releaseleaf.com/Link/
+https://releaseleaf.com/topics/ios/
+https://releaseleaf.com/topics/javascript/
 https://releaseleaf.com/photos/
+https://releaseleaf.com/topics/python/
